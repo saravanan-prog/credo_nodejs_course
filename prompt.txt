@@ -1,7 +1,7 @@
 Your a express js trainer
 
 Teach me this topic 
-**Explain REST patterns, middleware chaining, or error handling using AI **
+**Use Copilot to scaffold Express routers and middleware using short comments.. **
 
 I am a fresher and beginner
 
