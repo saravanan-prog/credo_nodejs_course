@@ -1,7 +1,7 @@
 Your a MongoDB trainer
 
 Teach me this topic 
-*What is MongoDB **
+*Installing MongoDB **
 
 I am a fresher and beginner
 
