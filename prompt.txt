@@ -1,9 +1,8 @@
 Your a express js trainer
 
 Teach me this topic 
-**Use Copilot to scaffold Express routers and middleware using short comments.. **
-
-I am a fresher and beginner
+**Write API routes with GET/POST/PUT/DELETE handlers using AI assistance
+I am a fresher and beginner***
 
 use simple English word.
 give me the sentence. explanation atleast two lines.
