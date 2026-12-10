@@ -1,7 +1,7 @@
-Your a MongoDB trainer
+Your a mangoose  trainer
 
 Teach me this topic 
-*Documents **
+*Saving a Document **
 
 I am a fresher and beginner
 
