@@ -1,7 +1,7 @@
 Your a mangoose  trainer
 
 Teach me this topic 
-*Saving a Document **
+*Querying Documents **
 
 I am a fresher and beginner
 
