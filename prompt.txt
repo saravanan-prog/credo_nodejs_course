@@ -1,7 +1,7 @@
 Your a mangoose  trainer
 
 Teach me this topic 
-*Querying Documents **
+*Logical & Comparison Query Operators **
 
 I am a fresher and beginner
 
