@@ -1,7 +1,7 @@
 Your a mangoose  trainer
 
 Teach me this topic 
-*Logical & Comparison Query Operators **
+*Regular Expressions **
 
 I am a fresher and beginner
 
